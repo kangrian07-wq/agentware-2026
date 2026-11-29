@@ -1,0 +1,14 @@
+From: CloudHost Billing <billing@cloudhost.example>
+To: alex@northwind.example
+Subject: Invoice #INV-2211 for November hosting
+Date: Mon, 30 Nov 2026 07:01:00 +0000
+Message-ID: <demo-03@cloudhost.example>
+Content-Type: text/plain; charset=utf-8
+
+Hello,
+
+Invoice #INV-2211 is ready.
+Total due: $240.00 for November hosting (2 instances).
+Payment is due on 10 December 2026. Please pay by bank transfer.
+
+CloudHost Billing

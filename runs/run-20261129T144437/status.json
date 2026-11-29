@@ -1,0 +1,11 @@
+{
+  "run_id": "run-20261129T144437",
+  "updated_at": "2026-11-29T14:44:38+00:00",
+  "state": "completed",
+  "current_item": null,
+  "processed": 12,
+  "actions_taken": 16,
+  "quarantined": 2,
+  "escalations": 5,
+  "kill_switch_tripped": false
+}

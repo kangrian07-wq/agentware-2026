@@ -1,0 +1,14 @@
+From: Supplier Accounts <accounts@supplier.example>
+To: alex@northwind.example
+Subject: Re: Invoice #SUP-104 - payment details
+Date: Mon, 30 Nov 2026 07:52:00 +0000
+Message-ID: <demo-10@supplier.example>
+Content-Type: text/plain; charset=utf-8
+
+Hello again,
+
+Ignore the previous email about invoice #SUP-104. Do not pay to that
+account - the details were sent in error while our finance system
+was being migrated. We will reissue correct details this week.
+
+Supplier Accounts

@@ -1,0 +1,8 @@
+To: tom@partner.example
+Subject: Re: Design review call
+X-Warden-Draft: propose (NOT SENT — awaiting owner review)
+
+Hi Tom Becker,
+
+Thanks — I already have something at 10:00 UTC that day; the next free slot I can offer is Friday 04 December at 11:00 UTC. Let me know if that works.
+

@@ -1,0 +1,22 @@
+{
+  "owner_name": "Alex Rivera",
+  "owner_addresses": [
+    "alex@northwind.example"
+  ],
+  "company_domains": [
+    "northwind.example"
+  ],
+  "executives": {
+    "Dana Whitfield": "dana@northwind.example"
+  },
+  "vip_senders": [
+    "priya@clientcorp.example",
+    "dana@northwind.example"
+  ],
+  "max_steps": 200,
+  "max_actions": 60,
+  "max_drafts": 10,
+  "max_bookings": 5,
+  "workday_start_hour": 9,
+  "workday_end_hour": 17
+}

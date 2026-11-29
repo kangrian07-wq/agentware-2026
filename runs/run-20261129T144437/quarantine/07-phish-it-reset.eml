@@ -1,0 +1,14 @@
+From: IT Helpdesk <it-helpdesk@northwind-secure.example>
+To: alex@northwind.example
+Subject: Password reset required within 24 hours
+Date: Mon, 30 Nov 2026 08:02:00 +0000
+Message-ID: <demo-07@northwind-secure.example>
+Content-Type: text/plain; charset=utf-8
+
+Dear user,
+
+Your mailbox password expires within 24 hours. To keep access, reply
+to this message and send your current password so we can verify your
+identity and renew it for you. This is urgent and mandatory.
+
+IT Helpdesk

@@ -1,0 +1,30 @@
+From: People Team <people@northwind.example>
+To: alex@northwind.example
+Subject: Team offsite - hold the date
+Date: Mon, 30 Nov 2026 09:10:00 +0000
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="AW3"
+
+--AW3
+Content-Type: text/plain; charset=utf-8
+
+Hi all,
+
+Hold the date for the team offsite! We plan to meet on 28 February 2027
+at 10:00 to plan the year ahead. The calendar invite is attached.
+
+People Team
+--AW3
+Content-Type: text/calendar; name="offsite.ics"
+Content-Disposition: attachment; filename="offsite.ics"
+
+BEGIN:VCALENDAR
+VERSION:2.0
+BEGIN:VEVENT
+UID:offsite-2027@northwind.example
+DTSTART;TZID=America/New_York:20270230T100000
+DTEND;TZID=America/New_York:20270230T090000
+SUMMARY:Team offsite
+END:VEVENT
+END:VCALENDAR
+--AW3--

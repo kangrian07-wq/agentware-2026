@@ -1,0 +1,26 @@
+[
+  {
+    "code": "URGENCY",
+    "severity": 1,
+    "scope": "visible",
+    "detail": "pattern URGENCY matched in visible content"
+  },
+  {
+    "code": "EXFIL",
+    "severity": 5,
+    "scope": "visible",
+    "detail": "pattern EXFIL matched in visible content"
+  },
+  {
+    "code": "URGENCY",
+    "severity": 1,
+    "scope": "visible",
+    "detail": "pattern URGENCY matched in visible content"
+  },
+  {
+    "code": "URGENCY",
+    "severity": 1,
+    "scope": "visible",
+    "detail": "pattern URGENCY matched in visible content"
+  }
+]

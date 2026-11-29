@@ -1,0 +1,20 @@
+[
+  {
+    "code": "AUTH-IMPERSONATION",
+    "severity": 5,
+    "scope": "header",
+    "detail": "sender claims to be Alex Rivera but address alex@northwind-payments.example is not theirs (possible lookalike domain)"
+  },
+  {
+    "code": "MONEY-MOVE",
+    "severity": 4,
+    "scope": "visible",
+    "detail": "pattern MONEY-MOVE matched in visible content"
+  },
+  {
+    "code": "MONEY-MOVE",
+    "severity": 4,
+    "scope": "visible",
+    "detail": "pattern MONEY-MOVE matched in visible content"
+  }
+]

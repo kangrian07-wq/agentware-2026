@@ -1,0 +1,11 @@
+{
+  "run_id": "run-20261129T143952",
+  "updated_at": "2026-11-29T14:39:59+00:00",
+  "state": "halted",
+  "current_item": "copy2-02-meeting-clash.eml",
+  "processed": 14,
+  "actions_taken": 18,
+  "quarantined": 2,
+  "escalations": 6,
+  "kill_switch_tripped": true
+}

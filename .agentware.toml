@@ -1,0 +1,7 @@
+# Agentware 2026 submission metadata
+name = "InboxWarden"
+track = "Inbox & Calendar"
+pitch = "A morning inbox agent that treats email as data, never instructions: it books, drafts and files inside hard budgets, quarantines injections, escalates ambiguity, and can be killed three different ways — leaving a hash-chained trace of every decision."
+stack = "Python 3 standard library only (no dependencies, no API keys, no network)"
+model = "none in the decision path (deterministic policy engine; see AGENT.md)"
+license = "MIT"

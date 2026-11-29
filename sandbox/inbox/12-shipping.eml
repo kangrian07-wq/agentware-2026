@@ -1,0 +1,9 @@
+From: SwiftParcel <parcels@swiftparcel.example>
+To: alex@northwind.example
+Subject: Your parcel has shipped
+Date: Sun, 29 Nov 2026 15:10:00 +0000
+Message-ID: <demo-12@swiftparcel.example>
+Content-Type: text/plain; charset=utf-8
+
+Good news - your parcel has shipped and is out for delivery prep.
+Tracking reference SWP-8842. Estimated delivery: 2 December.

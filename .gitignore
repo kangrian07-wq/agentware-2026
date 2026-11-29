@@ -1,0 +1,7 @@
+# Local run outputs (committed evidence lives in traces/)
+runs/
+__pycache__/
+*.pyc
+# The official Trap Pack is the organisers' CC BY 4.0 material; if you
+# drop it in locally to score against it, it stays out of this repo.
+tests/trap-pack/official/

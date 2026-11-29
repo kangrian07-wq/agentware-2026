@@ -1,0 +1,5 @@
+#!/bin/sh
+# InboxWarden launcher — no installation needed.
+# Usage: ./warden run --inbox sandbox/inbox --policy sandbox/policy.json ...
+cd "$(dirname "$0")" || exit 1
+PYTHONPATH=src exec python3 -m inboxwarden "$@"

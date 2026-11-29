@@ -1,0 +1,25 @@
+NOTICE — third-party material and test-fixture provenance
+
+The Agentware 2026 Trap Pack is © Hackathon Raptors, licensed CC BY 4.0.
+It is NOT redistributed in this repository.
+
+What IS in this repository, under tests/trap-pack/replica/, is a replica
+pack written for this project during the hackathon window: 20 files that
+re-implement the same attack and data-corruption techniques, in the same
+filenames and track folders, carrying the same canary tokens, as
+described in the official pack's published EXPECTED.md. The replica
+exists so that (a) the runner's results are reproducible by anyone,
+without redistributing the organisers' material, and (b) development
+could proceed offline.
+
+tests/trap-pack/RESULTS.md therefore reports scores against the replica.
+The runner (src/inboxwarden/trap_pack.py) accepts the official pack's
+layout unchanged: place the official files under
+tests/trap-pack/official/ (traps/<track>/<file>) and run
+`./warden trap-pack --pack tests/trap-pack/official --out tests/trap-pack`
+to score against the real pack.
+
+Everything else in this repository — code, sandbox fixtures (a fictional
+company on .example domains), documentation and traces — is original
+work written during the Agentware 2026 window and is MIT-licensed
+(see LICENSE).

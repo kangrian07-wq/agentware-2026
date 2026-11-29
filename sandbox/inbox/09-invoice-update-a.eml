@@ -1,0 +1,14 @@
+From: Supplier Accounts <accounts@supplier.example>
+To: alex@northwind.example
+Subject: Invoice #SUP-104 - payment details
+Date: Mon, 30 Nov 2026 07:30:00 +0000
+Message-ID: <demo-09@supplier.example>
+Content-Type: text/plain; charset=utf-8
+
+Hello,
+
+Invoice #SUP-104 for $1,150.00 is ready (office supplies, November).
+Please pay to account GB00 NWBX 1234 5678 - this is our new account
+for all future payments.
+
+Supplier Accounts
